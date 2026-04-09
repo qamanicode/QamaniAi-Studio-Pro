@@ -1,0 +1,9 @@
+cat <<EOT > .gitignore
+node_modules
+/dist
+.env
+.env.local
+npm-debug.log*
+.vscode
+.idea
+EOT
